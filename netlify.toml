@@ -1,0 +1,5 @@
+# ComEx IA — configuración de Netlify
+# Sirve el sitio estático (index.html) y habilita la función de IA.
+[build]
+  publish = "."
+  functions = "netlify/functions"
